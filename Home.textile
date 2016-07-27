@@ -1,0 +1,46 @@
+Welcome to the ruby_launchschool wiki!
+
+Course Catalog:
+
+Preparatory Work Info
+
+Course No.	Name	Prerequisite	Hours	Status
+95	Orientation		5 - 10	Completed
+100	Programming & Back-end Prep	95	20 - 60	Completed
+200	Front-end Prep	95	20 - 60	Completed
+Programming and Back-end Development Info
+
+Course No.	Name	Prerequisite	Hours	Status
+101	Programming Foundations	100	40 - 80	Completed
+109	Assessment Assessment: Ruby and General Programming	101	5-10	Completed
+120	Object Oriented Programming	109	20 - 40	Completed
+130	Ruby Foundations: More Topics	120	10 - 20	Completed
+149	Assessment Assessment: Object Oriented Programming & More Topics	120, 130	5 - 10	Completed
+170	Web Development	149	30 - 60	Completed
+179	Assessment Assessment: Web Development	170	5 - 10	Completed
+180	SQL and Relational Databases	179	40 - 80	In progress
+189	Assessment Assessment: SQL and Relational Databases	180	5 - 10	Not started
+Front-end Development Info
+
+Course No.	Name	Prerequisite	Hours	Status
+201	HTML and CSS	200	50 - 80	Completed
+209	Assessment Assessment: HTML and CSS	201	10	Completed
+220	JavaScript and Front End Programming	209	80 - 120	Not started
+249	Assessment Assessment: Javascript and Front End Programming	220	15	Not started
+260	Building Applications with Client-Side MVC	249	80 - 120	Not started
+299	Assessment Assessment: Front End Development Final	201, 220, 260	25	Not started
+Frameworks, Integrations and Advanced Topics Info
+
+Course No.	Name	Prerequisite	Hours	Status
+301	Rapid Prototyping with Ruby on Rails	179, 189, 299	80 - 120	Not started
+310	Build Robust and Production Quality Applications	301	120 - 200	Not started
+349	Assessment Assessment: Advanced Phase Midpoint	301, 310	1	Not started
+350	Practical Programming and Automation	349	40 - 80	Not started
+360	Working with Web APIs	349	60 - 100	Not started
+399	Assessment Assessment: Full Stack Final	301, 310, 350, 360	1	Not started
+Electives and Career Services Info
+
+Course No.	Name	Prerequisite	Hours	Status
+401	Career Services	399	hours vary	Not started
+410	Data Structures and Algorithm Analysis	399	60 - 100	Not started
+420	Advanced Ruby and Metaprogramming	399	60 - 100	Not started
